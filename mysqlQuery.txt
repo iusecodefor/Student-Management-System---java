@@ -1,0 +1,28 @@
+Database MYSQL
+
+Query
+
+CREATE TABLE student_details(
+Student_id int auto_increment primary key,
+First_Name varchar(100),
+Last_Name varchar(100),
+Age int,
+Email varchar(100),
+phone_number varchar(15),
+Address varchar(255),
+TotalMarks int
+);
+
+Features
+
+Add new student records
+
+View all students
+
+Update student details
+
+Delete student records
+
+MySQL database integration using JDBC
+
+Java JDBC-based Student Management System with MySQL implementing CRUD operations using DAO pattern.
